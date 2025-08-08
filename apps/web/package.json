@@ -9,12 +9,16 @@
     "start": "next start",
     "lint": "next lint",
     "lint:fix": "next lint --fix",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "i18n:extract": "next-i18next extract",
+    "i18n:compile": "next-i18next compile"
   },
   "dependencies": {
     "@workspace/ui": "workspace:*",
+    "clsx": "^2.1.1",
     "lucide-react": "^0.475.0",
     "next": "^15.4.5",
+    "next-intl": "^4.3.3",
     "next-themes": "^0.4.6",
     "react": "^19.1.1",
     "react-dom": "^19.1.1"

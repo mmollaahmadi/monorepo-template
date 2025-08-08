@@ -1,0 +1,46 @@
+{
+  "Error": {
+    "description": "<p>متأسفانه مشکلی رخ داده است.</p><p>می‌توانید تلاش کنید <retry>این صفحه را مجدداً بارگذاری کنید</retry>.</p>",
+    "title": "مشکلی پیش آمده است!"
+  },
+  "IndexPage": {
+    "description": "این یک نمونه است که استفاده از <code>next-intl</code> را با Next.js App Router نشان می‌دهد. هنگام تغییر زبان از بالا سمت راست، محتوای این صفحه تغییر می‌کند.",
+    "title": "نمونه next-intl"
+  },
+  "LocaleLayout": {
+    "title": "نمونه next-intl"
+  },
+  "LocaleSwitcher": {
+    "label": "تغییر زبان",
+    "locale": "{locale, select, de {🇩🇪 آلمانی} en {🇺🇸 انگلیسی} fa {🇮🇷 فارسی} other {ناشناخته}}"
+  },
+  "Manifest": {
+    "name": ""
+  },
+  "Navigation": {
+    "home": "خانه",
+    "pathnames": "نام‌های مسیر"
+  },
+  "NotFoundPage": {
+    "description": "لطفاً نوار آدرس مرورگر خود را بررسی کنید یا با استفاده از ناوبری به صفحه‌ای شناخته‌شده بروید.",
+    "title": "صفحه یافت نشد"
+  },
+  "PageLayout": {
+    "links": {
+      "docs": {
+        "description": "برای اطلاعات بیشتر درباره next-intl به مستندات رسمی مراجعه کنید.",
+        "href": "https://next-intl.dev",
+        "title": "مستندات"
+      },
+      "source": {
+        "description": "کد منبع این نمونه را در GitHub مشاهده کنید.",
+        "href": "https://github.com/amannn/next-intl/tree/main/examples/example-app-router",
+        "title": "کد منبع"
+      }
+    }
+  },
+  "PathnamesPage": {
+    "description": "<p>نام‌های مسیر نیز بین‌المللی شده‌اند.</p><p>اگر زبان پیش‌فرض انگلیسی باشد، <code>/en/pathnames</code> را در نوار آدرس مرورگر در این صفحه خواهید دید.</p><p>اگر زبان را به آلمانی تغییر دهید، آدرس مطابق با آن محلی‌سازی می‌شود (<code>/de/pfadnamen</code>).</p>",
+    "title": "نام‌های مسیر"
+  }
+}
